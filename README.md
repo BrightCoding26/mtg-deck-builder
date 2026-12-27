@@ -15,15 +15,27 @@ Builds 100-card Brawl decks from the cards you own in MTG Arena. For 64-bit Wind
 
 Keep the small MTG Deck Builder window open while you use the app. Its Help link covers common problems.
 
-To update, run the newer setup file. Your decks and collection are kept. To remove the app, use Windows Settings, then Apps. Your decks and collection stay in `%LOCALAPPDATA%\MTGDeckBuilderData`; delete that folder to remove them too.
+To update, close the app and Claude, then run the newer setup file. Your decks and collection are kept. To remove the app, use Windows Settings, then Apps. Your decks and collection stay in `%LOCALAPPDATA%\MTGDeckBuilderData`; delete that folder to remove them too.
 
 **Rather not install?** The [latest release](https://github.com/BrightCoding26/mtg-deck-builder/releases/latest) also has a zip. Extract it and double-click **Start Deck Builder** in the folder.
+
+## Make it better with your own Claude (optional)
+
+Claude can rebuild a deck around a plan, using cards you own, save each version, and play test games in this app to compare them. You need the Claude app for Windows, from [claude.com/download](https://claude.com/download), and a Claude account. A free account works, but has a message limit you may run into.
+
+1. At the bottom of the app's page, choose "Make the Claude add-on". A folder opens with a file called MTG Deck Builder.
+2. In Claude, open Settings, then Extensions. If you do not see it, choose Desktop app, then Manage next to Extensions. Drag the file onto that page and choose Install.
+3. Back in the app, choose "Improve with Claude" on a deck. It copies a request to paste into a new chat.
+
+Claude opens the app by itself when it needs it. To disconnect, remove MTG Deck Builder on the same Extensions page.
+
+## Testing a deck
 
 "Test this deck" plays 72 simulated games against 36 popular Brawl decks. The computer plays both sides, so use it to compare two of your decks, not to predict your win rate.
 
 ## What it does on your PC
 
-It finds your cards by reading Arena's memory, the way deck trackers do. It never changes the game or sends anything to it. Your collection stays on your PC. The app goes online only when you choose "Update card data", which downloads card information from Scryfall.
+It finds your cards by reading Arena's memory, the way deck trackers do. It never changes the game or sends anything to it. Your collection stays on your PC unless you use the Claude add-on. Then the cards and decks Claude looks at are sent to Anthropic, the company behind Claude, as part of your chat. The app itself goes online only when you choose "Update card data", which downloads card information from Scryfall.
 
 Third-party tools are not supported by Wizards of the Coast. Use it at your own risk.
 
