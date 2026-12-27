@@ -1,30 +1,34 @@
 # MTG Deck Builder
 
-Builds 100-card Brawl decks from the cards you own in MTG Arena. For 64-bit Windows 10 or 11. There is nothing to install.
+Builds 100-card Brawl decks from the cards you own in MTG Arena. For 64-bit Windows 10 or 11. Nothing else needs to be installed.
 
-**[Download the latest version](https://github.com/BrightCoding26/mtg-deck-builder/releases/latest)**: under "Assets", pick the file that starts with `MTG-Deck-Builder`. It is about 160 MB.
+**[Download the installer](https://github.com/BrightCoding26/mtg-deck-builder/releases/latest/download/MTG-Deck-Builder-Setup.exe)** (about 170 MB)
 
 ## Getting started
 
-1. Extract the zip: right-click it and choose "Extract All". Do not run it from inside the zip.
-2. Open the extracted folder and double-click **Start Deck Builder**. Windows may say it protected your PC, because the app is not signed. If you trust where you got it, choose "More info", then "Run anyway".
+1. Run `MTG-Deck-Builder-Setup.exe`. Windows may say it protected your PC, because the app is not signed. If you trust where you got it, choose "More info", then "Run anyway".
+2. The app opens when it is installed. Later, open **MTG Deck Builder** from the Start menu or the desktop.
 3. Start MTG Arena and log in.
 4. In the page that opens, choose "Read my collection from Arena". You can also paste a card list instead.
 5. Pick a commander, choose "Build deck", then "Copy for Arena".
 6. In Arena, open Decks and choose Import.
 
-Keep the black window open while you use the app. `READ ME FIRST.txt` in the zip covers common problems, updating and removing.
+Keep the small MTG Deck Builder window open while you use the app. Its Help link covers common problems.
+
+To update, run the newer setup file. Your decks and collection are kept. To remove the app, use Windows Settings, then Apps. Your decks and collection stay in `%LOCALAPPDATA%\MTGDeckBuilderData`; delete that folder to remove them too.
+
+**Rather not install?** The [latest release](https://github.com/BrightCoding26/mtg-deck-builder/releases/latest) also has a zip. Extract it and double-click **Start Deck Builder** in the folder.
 
 "Test this deck" plays 72 simulated games against 36 popular Brawl decks. The computer plays both sides, so use it to compare two of your decks, not to predict your win rate.
 
 ## What it does on your PC
 
-It finds your cards by reading Arena's memory, the way deck trackers do. It never changes the game or sends anything to it. Your collection stays in the app's folder. The app goes online only when you choose "Update card data", which downloads card information from Scryfall.
+It finds your cards by reading Arena's memory, the way deck trackers do. It never changes the game or sends anything to it. Your collection stays on your PC. The app goes online only when you choose "Update card data", which downloads card information from Scryfall.
 
 Third-party tools are not supported by Wizards of the Coast. Use it at your own risk.
 
 ## Licences
 
-The zip bundles separate programs, each under its own licence, listed in its `LICENSES.txt`. The simulated games use a modified version of [Forge](https://github.com/Card-Forge/forge) (GPL v3); the [complete source of the bundled build](https://github.com/BrightCoding26/forge/tree/9d07ab245874999806211c559cbe21a42883f44f) is public. The app's own Python source is in the zip under `src`, with the MIT License. Card data comes from [Scryfall](https://scryfall.com).
+The app bundles separate programs, each under its own licence, listed in its `LICENSES.txt`. The simulated games use a modified version of [Forge](https://github.com/Card-Forge/forge) (GPL v3); the [complete source of the bundled build](https://github.com/BrightCoding26/forge/tree/e8defb6dc66cf88c0271545d6c635af7e062e8fc) is public. The app's own Python source is in the app's folder under `src`, with the MIT License. Card data comes from [Scryfall](https://scryfall.com).
 
 MTG Deck Builder is unofficial fan content, not approved or endorsed by Wizards of the Coast. Magic: The Gathering is a trademark of Wizards of the Coast LLC.
