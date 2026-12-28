@@ -1,8 +1,8 @@
 # MTG Deck Builder
 
-Builds 100-card Brawl decks from the cards you own in MTG Arena. For 64-bit Windows 10 or 11. Nothing else needs to be installed.
+Builds Brawl and Standard decks from the cards you own in MTG Arena. For 64-bit Windows 10 or 11. Nothing else needs to be installed.
 
-**[Download the installer](https://github.com/BrightCoding26/mtg-deck-builder/releases/latest/download/MTG-Deck-Builder-Setup.exe)** (about 170 MB)
+**[Download the installer](https://github.com/BrightCoding26/mtg-deck-builder/releases/latest/download/MTG-Deck-Builder-Setup.exe)** (about 175 MB)
 
 ## Getting started
 
@@ -10,10 +10,14 @@ Builds 100-card Brawl decks from the cards you own in MTG Arena. For 64-bit Wind
 2. The app opens when it is installed. Later, open **MTG Deck Builder** from the Start menu or the desktop.
 3. Start MTG Arena and log in.
 4. In the page that opens, choose "Read my collection from Arena". You can also paste a card list instead.
-5. Pick a commander, choose "Build deck", then "Copy for Arena".
+5. Choose Brawl or Standard, pick a commander or a deck type, choose "Build deck", then "Copy for Arena".
 6. In Arena, open Decks and choose Import.
 
 Keep the small MTG Deck Builder window open while you use the app. Its Help link covers common problems.
+
+"Find my best deck" does more: it builds many decks from your cards, plays them against popular decks, and keeps the best. Leave it running while you are away, or overnight. You can stop it at any time.
+
+For Brawl, a small deck AI inside the app also changes up to 20 cards of each deck it builds, and shows you what it changed. It works without the internet.
 
 To update, close the app and Claude, then run the newer setup file. Your decks and collection are kept. To remove the app, use Windows Settings, then Apps. Your decks and collection stay in `%LOCALAPPDATA%\MTGDeckBuilderData`; delete that folder to remove them too.
 
@@ -27,11 +31,11 @@ Claude can rebuild a deck around a plan, using cards you own, save each version,
 2. In Claude, open Settings, then Extensions. If you do not see it, choose Desktop app, then Manage next to Extensions. Drag the file onto that page and choose Install.
 3. Back in the app, choose "Improve with Claude" on a deck. It copies a request to paste into a new chat.
 
-Claude opens the app by itself when it needs it. To disconnect, remove MTG Deck Builder on the same Extensions page.
+After you update the app, make the add-on again and install the new file. Claude opens the app by itself when it needs it. To disconnect, remove MTG Deck Builder on the same Extensions page.
 
 ## Testing a deck
 
-"Test this deck" plays 72 simulated games against 36 popular Brawl decks. The computer plays both sides, so use it to compare two of your decks, not to predict your win rate.
+"Test this deck" plays simulated games against popular decks: 72 games against 36 decks in Brawl. The computer plays both sides, so use it to compare two of your decks, not to predict your win rate. In Standard, compare only versions of the same deck.
 
 ## What it does on your PC
 
@@ -41,6 +45,6 @@ Third-party tools are not supported by Wizards of the Coast. Use it at your own 
 
 ## Licences
 
-The app bundles separate programs, each under its own licence, listed in its `LICENSES.txt`. The simulated games use a modified version of [Forge](https://github.com/Card-Forge/forge) (GPL v3); the [complete source of the bundled build](https://github.com/BrightCoding26/forge/tree/e8defb6dc66cf88c0271545d6c635af7e062e8fc) is public. The app's own Python source is in the app's folder under `src`, with the MIT License. Card data comes from [Scryfall](https://scryfall.com).
+The app bundles separate programs, each under its own licence, listed in its `LICENSES.txt`. The simulated games use a modified version of [Forge](https://github.com/Card-Forge/forge) (GPL v3); the [complete source of the bundled build](https://github.com/BrightCoding26/forge/tree/73adbb3e15bcb321e18a3956585c3ebbb25956d8) is public. The app's own Python source is in the app's folder under `src`, with the MIT License. Card data comes from [Scryfall](https://scryfall.com). The Standard tournament decks come from [MTG Deck Matchup](https://huggingface.co/datasets/Bauxitiego/mtg-deck-matchup) by Bauxitiego ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 MTG Deck Builder is unofficial fan content, not approved or endorsed by Wizards of the Coast. Magic: The Gathering is a trademark of Wizards of the Coast LLC.
