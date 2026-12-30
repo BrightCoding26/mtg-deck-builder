@@ -1,6 +1,6 @@
 # MTG Deck Builder
 
-Builds Brawl and Standard decks from the cards you own in MTG Arena. For 64-bit Windows 10 or 11. Nothing else needs to be installed.
+Builds Brawl, Standard and Historic decks from the cards you own in MTG Arena. For 64-bit Windows 10 or 11. Nothing else needs to be installed.
 
 **[Download the installer](https://github.com/BrightCoding26/mtg-deck-builder/releases/latest/download/MTG-Deck-Builder-Setup.exe)** (about 175 MB)
 
@@ -10,8 +10,8 @@ Builds Brawl and Standard decks from the cards you own in MTG Arena. For 64-bit 
 2. The app opens when it is installed. Later, open **MTG Deck Builder** from the Start menu or the desktop.
 3. Start MTG Arena and log in.
 4. In the page that opens, choose "Read my collection from Arena". You can also paste a card list instead.
-5. Choose Brawl or Standard, pick a commander or a deck type, choose "Build deck", then "Copy for Arena".
-6. In Arena, open Decks and choose Import.
+5. Choose Brawl, Standard or Historic, pick a commander or a deck type, choose "Build deck", then "Copy for Arena".
+6. In Arena, open Decks and choose Import. Arena may label a 60-card deck as another format it also fits, such as Alchemy. If so, change the deck's format there.
 
 Keep the small MTG Deck Builder window open while you use the app. Its Help link covers common problems.
 
@@ -35,7 +35,7 @@ After you update the app, make the add-on again and install the new file. Claude
 
 ## Testing a deck
 
-"Test this deck" plays simulated games against popular decks: 72 games against 36 decks in Brawl. The computer plays both sides, so use it to compare two of your decks, not to predict your win rate. In Standard, compare only versions of the same deck.
+"Test this deck" plays simulated games against popular decks: 72 games against 36 decks in Brawl. The computer plays both sides, so use it to compare two of your decks, not to predict your win rate. In Standard and Historic, compare only versions of the same deck.
 
 ## What it does on your PC
 
@@ -45,6 +45,6 @@ Third-party tools are not supported by Wizards of the Coast. Use it at your own 
 
 ## Licences
 
-The app bundles separate programs, each under its own licence, listed in its `LICENSES.txt`. The simulated games use a modified version of [Forge](https://github.com/Card-Forge/forge) (GPL v3); the [complete source of the bundled build](https://github.com/BrightCoding26/forge/tree/73adbb3e15bcb321e18a3956585c3ebbb25956d8) is public. The app's own Python source is in the app's folder under `src`, with the MIT License. Card data comes from [Scryfall](https://scryfall.com). The Standard tournament decks come from [MTG Deck Matchup](https://huggingface.co/datasets/Bauxitiego/mtg-deck-matchup) by Bauxitiego ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+The app bundles separate programs, each under its own licence, listed in its `LICENSES.txt`. The simulated games use a modified version of [Forge](https://github.com/Card-Forge/forge) (GPL v3); the [complete source of the bundled build](https://github.com/BrightCoding26/forge/tree/c8f6ab9c5320d5ababe82afd92c98ca3920f5652) is public. The app's own Python source is in the app's folder under `src`, with the MIT License. Card data comes from [Scryfall](https://scryfall.com). The Standard tournament decks come from [MTG Deck Matchup](https://huggingface.co/datasets/Bauxitiego/mtg-deck-matchup) by Bauxitiego ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The Historic deck types are grouped from public deck lists on [Archidekt](https://archidekt.com).
 
 MTG Deck Builder is unofficial fan content, not approved or endorsed by Wizards of the Coast. Magic: The Gathering is a trademark of Wizards of the Coast LLC.
